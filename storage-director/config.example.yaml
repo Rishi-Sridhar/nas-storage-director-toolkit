@@ -1,0 +1,12 @@
+host: nas.example.invalid
+protected_namespaces:
+  - /srv/storage/protected
+pools:
+  - name: POOL_A
+    path: /srv/storage/pool-a
+    capacity_bytes: 10000000000000
+  - name: POOL_B
+    path: /srv/storage/pool-b
+    capacity_bytes: 10000000000000
+credentials:
+  api_key: <api-key>

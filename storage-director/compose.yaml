@@ -1,0 +1,9 @@
+services:
+  director:
+    build: .
+    environment:
+      DIRECTOR_HOST: nas.example.invalid
+      DIRECTOR_API_KEY: <api-key>
+    volumes:
+      - /srv/storage/pool-a:/srv/storage/pool-a:ro
+      - /srv/storage/pool-b:/srv/storage/pool-b:ro

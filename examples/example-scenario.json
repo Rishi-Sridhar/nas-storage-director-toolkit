@@ -1,0 +1,6 @@
+{
+  "scenario": "synthetic-capacity-check",
+  "pools": ["POOL_A", "POOL_B", "POOL_C"],
+  "requested_bytes": 250000000000,
+  "protected_namespace": "<protected-namespace-example>"
+}

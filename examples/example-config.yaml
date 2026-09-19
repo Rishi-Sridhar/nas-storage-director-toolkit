@@ -1,0 +1,4 @@
+pool: POOL_A
+path: /srv/storage/pool-a
+arr_id: <arr-id>
+torrent_hash: <torrent-hash>
