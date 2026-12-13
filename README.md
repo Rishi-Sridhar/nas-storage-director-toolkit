@@ -1,5 +1,9 @@
 # NAS Storage Director Toolkit
 
+[Feature tour and demo setup](docs/showcase.md)
+
+![Storage Director web overview rendered with synthetic data](docs/images/web.jpg)
+
 Storage Director is the underlying concept: a small, read-model-first layer
 for making storage placement visible, explainable, and safe.
 
